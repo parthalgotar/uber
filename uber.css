@@ -1,0 +1,16 @@
+.nav-1{
+    padding: 0px 100px;
+}
+@media (max-width:768px) {
+    .nav1{
+        padding: 0px 20px;
+    }
+
+    .img9{
+        height: 200px;
+        width: 200px;
+    }
+    
+}
+
+
